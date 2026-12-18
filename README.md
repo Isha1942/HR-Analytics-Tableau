@@ -17,7 +17,15 @@ Tableau Desktop, Excel
 - Employees under 25 have the highest attrition rate (39.2%)
 
 ## Screenshots
-![Attrition Overview](screenshots/attrition-overview.png)
+
+### Employee Attrition Analysis
+![Employee Attrition Analysis](screenshots/Employee_Attrition_Analysis.png)
+
+### Salary and Experience
+![Salary and Experience](screenshots/Salary_and_Experience.png)
+
+### Satisfaction and Risk
+![Satisfaction and Risk](screenshots/Satisfaction_and_Risk_.png)
 
 ## Files
 - HR_Analytics.twbx: Tableau packaged workbook
