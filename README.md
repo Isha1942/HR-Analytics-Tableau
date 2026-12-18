@@ -19,13 +19,13 @@ Tableau Desktop, Excel
 ## Screenshots
 
 ### Employee Attrition Analysis
-![Employee Attrition Analysis](screenshots/Employee_Attrition_Analysis.png)
+![Employee Attrition Analysis](screenshots/Employee Attrition Analysis.png)
 
 ### Salary and Experience
-![Salary and Experience](screenshots/Salary_and_Experience.png)
+![Salary and Experience](screenshots/Salary and Experience.png)
 
 ### Satisfaction and Risk
-![Satisfaction and Risk](screenshots/Satisfaction_and_Risk_.png)
+![Satisfaction and Risk](screenshots/Satisfaction and Risk.png)
 
 ## Files
 - HR_Analytics.twbx: Tableau packaged workbook
